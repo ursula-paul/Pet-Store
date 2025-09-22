@@ -1,3 +1,4 @@
+/*
 public class PetStore {
     public static void main(String[] args) {
         System.out.println("Welcome to the Pet Store!");
@@ -21,5 +22,20 @@ public class PetStore {
         // System.out.println("Total revenue: " + revenueMade);
         System.out.println("Total revenue: " + revenueMade);
 
+    }
+}
+    */
+
+public class PetStore {
+    String storeName;
+
+    // constructor
+    public PetStore(String name) {
+        storeName = name;
+    }
+
+    // method: sell a pet
+    public void sellPet(Pet pet) {
+        System.out.println("Selling " + pet.name + " for $" + pet.price);
     }
 }
