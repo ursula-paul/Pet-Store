@@ -1,8 +1,11 @@
 
-# 🐾 PetStore — Java Mini Project
+# 🐾 PetStore 🐶🐱 — Java Mini Project
 
-This is my first **Java practice project**, built while learning variables and basic operations.  
+A simple Java project that simulates a pet store.
+
+This is my first **Java practice project**, built while learning variables and basic operations.    
 The project simulates a simple pet store where we keep track of animals, update sales, and calculate revenue.
+Originally built to practice **variable manipulation**, and now updated to follow **Object-Oriented Programming (OOP)** principles.
 
 ---
 
@@ -11,6 +14,11 @@ The project simulates a simple pet store where we keep track of animals, update 
 - Performing arithmetic operations to update variables
 - Using `System.out.println()` to display output
 - Simulating real-world logic (selling pets, updating revenue)
+  
+- ## Features
+- Create pets using classes and constructors
+- Track pet information (name, type, age, price)
+- Display details using instance methods
 
 ---
 
@@ -23,7 +31,7 @@ The project simulates a simple pet store where we keep track of animals, update 
 
 ---
 
-## 📝 Example Output
+## 📝 Example Output 
 ```
 
 Welcome to the Pet Store!
@@ -31,6 +39,19 @@ Happy pets
 Dogs left: 5
 Cats left: 6
 Total revenue: 310.0
+
+Updated example Update 
+
+Welcome to the Pet Store!
+Pet name: Browne
+Pet type: Dog
+Age: 2
+Price: 160.0
+
+
+## Updates
+- **v1.0**: Basic version with only variables and print statements  
+- **v2.0**: Refactored to OOP with classes, objects, and methods
 
 ````
 
